@@ -488,7 +488,7 @@ html {
     .circle-bg {
       width: 500px;
       height: 500px;
-      background: url('./asset/SVG.png') no-repeat center/cover;
+      background: url('../asset/SVG.png') no-repeat center/cover;
       position: relative;
     }
 
@@ -1272,4 +1272,5 @@ html {
       .social-icons{
         justify-content: space-evenly;
       }
+
     }
